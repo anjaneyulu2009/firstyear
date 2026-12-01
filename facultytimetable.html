@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Timetable</title>
+
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            background-color: white;
+            margin: 0;
+            padding: 0;
+            font-size: 12px;
+        }
+
+        .container {
+            width: 98%;
+            margin: 20px auto;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 18px;
+        }
+
+        .dropdown {
+            margin: 10px 0;
+        }
+
+        select {
+            font-size: 11px;
+            padding: 2px;
+        }
+
+        .academic-title {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .showing {
+            font-weight: bold;
+            margin-top: 35px;
+            margin-bottom: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+            text-align: center;
+        }
+
+        th, td {
+            border: 1px solid white;
+            padding: 7px 2px;
+            font-size: 11px;
+            word-wrap: break-word;
+        }
+
+        th {
+            background-color: aqua;
+            color: white;
+        }
+
+        td {
+            height: 28px;
+        }
+
+        th:first-child,
+        td:first-child {
+            width: 35px;
+        }
+
+        .small {
+            width: 18px;
+        }
+
+        .subject {
+            line-height: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                width: 99%;
+                overflow-x: auto;
+            }
+
+            table {
+                min-width: 700px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Faculty timetable</h2>
+
+    <div class="dropdown">
+        Academic year:
+        <select>
+            <option>Select year</option>
+            <option>2026-2027</option>
+            <option>2025-2026</option>
+        </select>
+    </div>
+
+    <div class="dropdown">
+        Semester:
+        <select>
+            <option>Select semester</option>
+            <option>Semester 1</option>
+            <option>Semester 2</option>
+        </select>
+    </div>
+
+    <h2 class="academic-title">Academic timetable</h2>
+
+    <div class="showing">
+        Showing 1-5 items of 5 items
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Day</th>
+                <th class="small">1</th>
+                <th>2</th>
+                <th>3</th>
+                <th>4</th>
+                <th class="small">5</th>
+                <th class="small">6</th>
+                <th>7</th>
+                <th>8</th>
+                <th>9</th>
+                <th class="small">10</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>mon</td>
+                <td>-</td>
+                <td class="subject">
+                    24SC1204-E-L-S15<br>
+                    ROOMNO-C206
+                </td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+
+            <tr>
+                <td>tue</td>
+                <td>-</td>
+                <td>-</td>
+                <td class="subject">
+                    24SC1204-E-L-S15<br>
+                    ROOMNO-C206
+                </td>
+                <td class="subject">
+                    24SC1204-E-L-S15<br>
+                    ROOMNO-C206
+                </td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+
+            <tr>
+                <td>wed</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td class="subject">
+                    24SC1204-E-L-S15<br>
+                    ROOMNO-C206
+                </td>
+                <td class="subject">
+                    24SC1204-E-L-S15<br>
+                    ROOMNO-C206
+                </td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+
+            <tr>
+                <td>thur</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td class="subject">
+                    24SC1204-E-P-S15<br>
+                    ROOMNO-C406
+                </td>
+                <td class="subject">
+                    24SC1204-E-P-S15<br>
+                    ROOMNO-C406
+                </td>
+                <td>-</td>
+            </tr>
+
+            <tr>
+                <td>fri</td>
+                <td>-</td>
+                <td>-</td>
+                <td class="subject">
+                    24SC1204-E-P-S15<br>
+                    ROOMNO-C406
+                </td>
+                <td class="subject">
+                    24SC1204-E-P-S15<br>
+                    ROOMNO-C406
+                </td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+
+            <tr>
+                <td>sat</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td class="subject">
+                    24SC1204-E-P-S15<br>
+                    ROOMNO-C406
+                </td>
+                <td class="subject">
+                    24SC1204-E-P-S15<br>
+                    ROOMNO-C406
+                </td>
+                <td>-</td>
+            </tr>
+
+        </tbody>
+    </table>
+
+</div>
+
+</body>
+</html>
